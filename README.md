@@ -71,10 +71,6 @@ object Danila : Developer {
 
 <img alt="Streak" src="https://streak-stats.demolab.com/?user=danbeldev&theme=tokyonight&hide_border=true"/>
 
-<img width="100%" alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=danbeldev&theme=tokyo-night&hide_border=true&area=true"/>
-
-<img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=danbeldev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7"/>
-
 </div>
 
 ---
